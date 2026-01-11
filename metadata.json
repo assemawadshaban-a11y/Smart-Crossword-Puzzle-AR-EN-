@@ -1,0 +1,5 @@
+{
+  "name": "Smart Crossword Puzzle (AR/EN)",
+  "description": "An AI-powered interactive crossword puzzle app supporting Arabic and English, featuring dynamic generation, dark mode, and smart hints.",
+  "requestFramePermissions": []
+}
